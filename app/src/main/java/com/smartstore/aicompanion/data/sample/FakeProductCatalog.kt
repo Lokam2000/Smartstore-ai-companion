@@ -1,0 +1,137 @@
+package com.smartstore.aicompanion.data.sample
+
+import com.smartstore.aicompanion.domain.model.Product
+import com.smartstore.aicompanion.domain.model.ProductCategory
+
+object FakeProductCatalog {
+    val products = listOf(
+        Product(
+            id = "p001",
+            name = "Organic Honeycrisp Apples",
+            brand = "Orchard Lane",
+            category = ProductCategory.Fresh,
+            price = 5.99,
+            rating = 4.8,
+            aisle = "A1",
+            shelf = "Produce Island",
+            inventoryCount = 68,
+            imageEmoji = "🍎",
+            description = "Crisp, sweet apples sourced from regional organic farms.",
+            tags = listOf("organic", "fruit", "snack", "fresh"),
+            nutritionScore = "A",
+            isDeal = true
+        ),
+        Product(
+            id = "p002",
+            name = "Cold Brew Oat Latte",
+            brand = "NorthStar Cafe",
+            category = ProductCategory.Dairy,
+            price = 4.49,
+            rating = 4.6,
+            aisle = "C3",
+            shelf = "Chilled Drinks",
+            inventoryCount = 34,
+            imageEmoji = "☕",
+            description = "Smooth cold brew blended with creamy oat milk.",
+            tags = listOf("coffee", "plant-based", "breakfast", "chilled"),
+            nutritionScore = "B",
+            isDeal = false
+        ),
+        Product(
+            id = "p003",
+            name = "Ancient Grain Quinoa Bowl",
+            brand = "Market Kitchen",
+            category = ProductCategory.Frozen,
+            price = 6.79,
+            rating = 4.5,
+            aisle = "F2",
+            shelf = "Smart Meals",
+            inventoryCount = 21,
+            imageEmoji = "🥗",
+            description = "Microwave-ready quinoa bowl with roasted vegetables and tahini sauce.",
+            tags = listOf("healthy", "frozen", "vegetarian", "meal"),
+            nutritionScore = "A",
+            isDeal = true
+        ),
+        Product(
+            id = "p004",
+            name = "Sea Salt Avocado Crisps",
+            brand = "Crunch Lab",
+            category = ProductCategory.Snacks,
+            price = 3.99,
+            rating = 4.3,
+            aisle = "B4",
+            shelf = "Better Snacks",
+            inventoryCount = 47,
+            imageEmoji = "🥑",
+            description = "Baked crisps with avocado oil and flaky sea salt.",
+            tags = listOf("snack", "gluten-free", "deal", "crisps"),
+            nutritionScore = "B",
+            isDeal = true
+        ),
+        Product(
+            id = "p005",
+            name = "Ultra Soft Bamboo Towels",
+            brand = "EverHome",
+            category = ProductCategory.Household,
+            price = 12.99,
+            rating = 4.7,
+            aisle = "H1",
+            shelf = "Home Essentials",
+            inventoryCount = 15,
+            imageEmoji = "🧻",
+            description = "Sustainable paper towels made with bamboo fiber.",
+            tags = listOf("household", "eco", "paper", "cleaning"),
+            nutritionScore = "N/A",
+            isDeal = false
+        ),
+        Product(
+            id = "p006",
+            name = "Turmeric Ginger Wellness Shot",
+            brand = "Vital Press",
+            category = ProductCategory.Wellness,
+            price = 3.49,
+            rating = 4.4,
+            aisle = "W2",
+            shelf = "Functional Drinks",
+            inventoryCount = 52,
+            imageEmoji = "🫚",
+            description = "Cold-pressed turmeric, ginger, lemon, and black pepper wellness shot.",
+            tags = listOf("wellness", "immune", "ginger", "cold-pressed"),
+            nutritionScore = "A",
+            isDeal = false
+        ),
+        Product(
+            id = "p007",
+            name = "Stoneground Almond Butter",
+            brand = "Trail & Table",
+            category = ProductCategory.Pantry,
+            price = 8.99,
+            rating = 4.9,
+            aisle = "P5",
+            shelf = "Nut Butters",
+            inventoryCount = 29,
+            imageEmoji = "🥜",
+            description = "Single-ingredient almond butter with a creamy stoneground texture.",
+            tags = listOf("protein", "pantry", "breakfast", "nut butter"),
+            nutritionScore = "A",
+            isDeal = false
+        ),
+        Product(
+            id = "p008",
+            name = "Greek Yogurt Protein Cups",
+            brand = "Blue Meadow",
+            category = ProductCategory.Dairy,
+            price = 5.49,
+            rating = 4.6,
+            aisle = "C1",
+            shelf = "Yogurt Bay",
+            inventoryCount = 64,
+            imageEmoji = "🥣",
+            description = "Four-pack of vanilla Greek yogurt cups with 17g protein each.",
+            tags = listOf("protein", "dairy", "breakfast", "snack"),
+            nutritionScore = "A",
+            isDeal = true
+        )
+    )
+}
