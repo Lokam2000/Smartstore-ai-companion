@@ -195,7 +195,7 @@ docs/screenshots/profile.png
 - Compose UI tests for navigation and cart flows.
 - CI build workflow for GitHub Actions.
 
-## Interview Talking Points
+## Engineering Highlights
 
 - Clean separation between domain contracts and data implementations.
 - Room-backed offline cart demonstrates practical local-first architecture.
